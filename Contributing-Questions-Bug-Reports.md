@@ -1,4 +1,3 @@
-# Contributing
 ## I found a bug
 Create an issue. Add the `bug` label. Make sure to explain:
 - Describe the bug
