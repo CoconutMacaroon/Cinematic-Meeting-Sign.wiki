@@ -1,1 +1,1 @@
-Welcome to the Cinematic-Meeting-Sign wiki!
+Welcome to the Cinematic Meeting Sign wiki!
