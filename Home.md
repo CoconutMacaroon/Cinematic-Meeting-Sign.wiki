@@ -1,1 +1,1 @@
-Welcome to the Cinematic Meeting Sign wiki!
+Welcome to the Cinematic Meeting Sign wiki! This contains information about this tutorial and the code that goes with it, as well as containing information on how to report an issue or a question.
